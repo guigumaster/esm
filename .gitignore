@@ -1,0 +1,47 @@
+# tensor dumps
+*.pt
+
+# Large data and model files #
+###############################
+data/
+models/
+checkpoints/
+outputs/
+log/
+
+# Large model files
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.pth
+
+# Compiler Output #
+###################
+*.py[cod]
+*.so
+*.o
+*.exe
+*.class
+
+# Folders #
+###########
+bin/
+build/
+dist/
+local/
+tmp/
+__pycache__/
+*.egg-info/
+.idea/
+.ipynb_checkpoints/
+.vscode/
+esm/dev
+
+# Junk #
+########
+.DS_Store*
+.*.swp
+*.swp
+*.log
+*~
